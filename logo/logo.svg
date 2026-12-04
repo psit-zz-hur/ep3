@@ -7,9 +7,9 @@
     </linearGradient>
   </defs>
   <rect width="1024" height="1024" fill="url(#bg)"/>
-  <!-- Portrait pair, mirrored left-right -->
-  <circle cx="256" cy="256" r="256" fill="#e3401f"/>
-  <circle cx="256" cy="768" r="256" fill="#1c3f7a"/>
-  <circle cx="768" cy="256" r="256" fill="#e3401f"/>
-  <circle cx="768" cy="768" r="256" fill="#1c3f7a"/>
+  <!-- Dots numbered clockwise from top left -->
+  <circle cx="256" cy="256" r="256" fill="#1c3f7a"/><!-- 1 blue -->
+  <circle cx="768" cy="256" r="256" fill="#e3401f"/><!-- 2 red -->
+  <circle cx="768" cy="768" r="256" fill="#1c3f7a"/><!-- 3 blue -->
+  <circle cx="256" cy="768" r="256" fill="#e3401f"/><!-- 4 red -->
 </svg>
