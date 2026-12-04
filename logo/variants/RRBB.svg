@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background corners, clockwise from top left: 1=R 2=R 3=B 4=B -->
+  <defs>
+    <linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#e3401f"/><stop offset="1" stop-color="#e3401f"/></linearGradient>
+    <linearGradient id="bot" x1="0" x2="1"><stop offset="0" stop-color="#1c3f7a"/><stop offset="1" stop-color="#1c3f7a"/></linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <mask id="m"><rect width="1024" height="1024" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bot)"/>
+  <rect width="1024" height="1024" fill="url(#top)" mask="url(#m)"/>
+  <circle cx="256" cy="256" r="256" fill="#1c3f7a"/><!-- dot 1 -->
+  <circle cx="768" cy="256" r="256" fill="#e3401f"/><!-- dot 2 -->
+  <circle cx="768" cy="768" r="256" fill="#1c3f7a"/><!-- dot 3 -->
+  <circle cx="256" cy="768" r="256" fill="#e3401f"/><!-- dot 4 -->
+</svg>
