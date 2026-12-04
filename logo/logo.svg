@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 512" width="1024" height="512">
-  <!-- Background: placeholder red (Itsukushima vermilion guess) -->
-  <rect width="1024" height="512" fill="#e3401f"/>
-  <!-- Dots: placeholder blue (cyanotype guess); mirrored pair, touching at center -->
-  <circle cx="256" cy="256" r="256" fill="#1c3f7a"/>
+  <defs>
+    <!-- Background fades blue (left) to red (right); colors are placeholders -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1c3f7a"/>
+      <stop offset="1" stop-color="#e3401f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="512" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="256" fill="#e3401f"/>
   <circle cx="768" cy="256" r="256" fill="#1c3f7a"/>
 </svg>
